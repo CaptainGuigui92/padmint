@@ -67,7 +67,7 @@ jobs:
           echo "matrix=$matrix" >> "$GITHUB_OUTPUT"
   build:
     needs: select-games
-    rruns-on: macos-15-intel
+    runs-on: macos-15-intel
     timeout-minutes: 300
     strategy:
       fail-fast: false
