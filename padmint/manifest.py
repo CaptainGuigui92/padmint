@@ -22,7 +22,7 @@ HOSTS = {"macos-arm64", "macos-x86_64", "linux-x86_64", "linux-arm64", "windows-
 # A step's "on" lists the systems it runs on; without it, a step runs everywhere.
 SYSTEMS = {"macos", "linux", "windows"}
 HOST_STATES = {"verified", "experimental", "planned", "unsupported"}
-RUNNABLE_STATES = {"verified", "experimental"}
+RUNNABLE_STATES = {"verified", "experimental", "unsupported", "planned"}
 TARGETS = {"ios", "macos", "android", "windows", "linux"}
 # {app}: the published app a game pack links against (padmint build --app).
 # {python}: the Python running PadMint (Windows has no python3 command).
