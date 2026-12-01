@@ -33,9 +33,10 @@
     ],
     "targets": {
       "ios": {
-        "hosts": {
-          "macos-arm64": "experimental"
-        },
+           "hosts": {
+     "macos-arm64": "experimental",
+     "macos-x86_64": "experimental"
+   },
         "tools": [
           "git",
           "cmake",
